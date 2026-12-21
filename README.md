@@ -28,7 +28,6 @@
 | :--- | :---: | :--- |
 | [**electrical_shop**](https://github.com/hashdeveloper1/electrical_shop) | `Odoo 16 & 20` | Multi-branch Retail ERP & POS (AVCO costing, 80mm thermal receipts) + idempotent Odoo 20 Online JSON-2/RPC engine (16 custom models, unit tests). |
 | [**odoo-fayd-academy**](https://github.com/hashdeveloper1/odoo-fayd-academy) | `Odoo 20` | Full Educational Academy ERP, Bilingual Student/Teacher Portals, Gamification, Enterprise-style OWL App Drawer Theme & Docker Compose. |
-| [**odoo-elite-dashboard**](https://github.com/hashdeveloper1/odoo-elite-dashboard) | `Odoo 16` | Unified Executive Analytics Dashboard built with OWL & Python HTTP JSON Controllers across Sales, Purchase, Inventory, Accounting, and HR. |
 | [**odoo-phone-shop-erp**](https://github.com/hashdeveloper1/odoo-phone-shop-erp) | `Odoo 16` | End-to-end Phone Retail Store ERP covering POS orders, vendor purchases, stock transfers, simplified accounting, and QWeb reports. |
 
 ---
